@@ -1,5 +1,8 @@
 package-as: DBM-CountPack-Overwatch
 enable-nolib-creation: no
 
+required-dependencies:
+  - deadly-boss-mods
+
 move-folders:
   DBM-CountPack-Overwatch/DBM-CountPack-Overwatch: DBM-CountPack-Overwatch
